@@ -1,5 +1,3 @@
-# Making your first Texture Pack
-
 This guide is going to outline how to create a texture pack for Roblox using RobloxTexturePackGenerator.
 
 ### Prerequisites
