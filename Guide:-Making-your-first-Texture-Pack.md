@@ -20,8 +20,8 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 5. A window like this should pop up. Click the ➕ icom in the top left corner.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step5.png?raw=true" width="500">
 
-6. You should now be taken to this page with different Material Options. Click the one with the blue logo in the bottom right corner.
-<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step6.png?raw=true" width="500">
+6. You should now be taken to this page with different Material Options. Click the one with the blue logo.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step6.png?raw=true" width="650">
 
 7. A menu should pop up on your right hand side. Under General, Give your Texture pack a name. I called mine "MySuperCoolMaterial".
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step7.png?raw=true" width="500">
