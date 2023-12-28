@@ -37,13 +37,15 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step8.png?raw=true" height="350">  
 
 ***
-9. Choose your file in the window that pops up and click Open. I chose this Rusty texture i found online.
+9. Choose your file in the window that pops up and click Open. I chose this rusty texture i found online.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step9.png?raw=true" height="350">  
 
 ***
 10. Close the material manager window by clicking the ❌ in the top right corner.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step10.png?raw=true" height="350">
+
 ## Step 2: Upload your model to Roblox
+
 1. After closing the Material Manager. Head over to the "Explorer" Window and click the arrow next to "MaterialService".
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step1.png?raw=true" height="350">  
 
