@@ -4,7 +4,7 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 * Roblox Studio Installed ([Install Link](https://setup.rbxcdn.com/RobloxStudioInstaller.exe))
 * RobloxTexturePackGenerator Installed ([Install Link](https://axell.me/rtpg/download.html))
 * .NET Framework 4.8 Runtime ([Install Link](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer))
-## Creating your Material Variant.
+## Step 1: Creating your Material Variant.
 1. Open up Roblox Studio by searching for it in Windows Search.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step1.png?raw=true" height="350">
 
@@ -43,3 +43,26 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 ***
 10. Close the material manager window by clicking the ❌ in the top right corner.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step10.png?raw=true" height="350">
+## Step 2: Upload your model to Roblox
+1. After closing the Material Manager. Head over to the "Explorer" Window and click the arrow next to "MaterialService".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step1.png?raw=true" height="350">  
+
+***
+2. This will show all Material Variants. Right click the one you just created.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step2.png?raw=true" height="350">  
+
+***
+3. In the right-click menu, Choose "Save to Roblox".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step3.png?raw=true" height="350">  
+
+***
+4. This window should pop up. Tick the box labeled "Distribute on Marketplace".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step4.png?raw=true" height="350">  
+
+***
+5. Click the "Submit" Button and wait for your model to upload.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step5.png?raw=true" height="350">  
+
+***
+6. After your model has uploaded, Click the little copy icon next to your assetid. This will copy your id to the clipboard.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step6.png?raw=true" height="350">  
