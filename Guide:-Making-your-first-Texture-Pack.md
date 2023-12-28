@@ -5,6 +5,7 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 * RobloxTexturePackGenerator Installed ([Install Link](https://axell.me/rtpg/download.html))
 * .NET Framework 4.8 Runtime ([Install Link](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer))
 ## Guide
+### Creating your Material Variant.
 1. Open up Roblox Studio by searching for it in Windows Search.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step1.png?raw=true" width="500">
 
@@ -13,3 +14,24 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 
 3. Click "New" in the menu that opens.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step3.png?raw=true" width="500">
+
+4. When Roblox studio finishes loading, it should look something like this. Click "Material Manager".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step4.png?raw=true" width="500">
+
+5. A window like this should pop up. Click the ➕ icom in the top left corner.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step5.png?raw=true" width="500">
+
+6. You should now be taken to this page with different Material Options. Click the one with the blue logo in the bottom right corner.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step6.png?raw=true" width="500">
+
+7. A menu should pop up on your right hand side. Under General, Give your Texture pack a name. I called mine "MySuperCoolMaterial".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step7.png?raw=true" width="500">
+
+8. Scroll down in the menu on your right and. Under "Texture Maps" and "Color", Click the upload button.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step8.png?raw=true" width="500">
+
+9. Choose your file in the window that pops up and click Open. I chose this Rusty texture i found online.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step9.png?raw=true" width="500">
+
+10. Close the material manager window by clicking the ❌ in the top right corner.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/step10.png?raw=true" width="500">
