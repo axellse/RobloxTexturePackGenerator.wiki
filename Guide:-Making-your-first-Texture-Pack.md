@@ -68,3 +68,30 @@ This guide is going to outline how to create a texture pack for Roblox using Rob
 ***
 6. After your model has uploaded, Click the little copy icon next to your assetid. This will copy your id to the clipboard.
 <img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part2step6.png?raw=true" height="350">  
+
+## Step 3: Using the Texture Pack Generator
+1. Find the folder you extracted when installing RobloxTexturePackGenerator. The folder should look something like this. Start the program called "Roblox Texture Pack Generator".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part3step1.png?raw=true" height="350">  
+
+***
+2. If you get a popup telling you the program is unknown, Click "More Information" and then "Run anyways".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part3step2.png?raw=true" height="350">  
+
+***
+3. After the software starts, paste (CTRL + V) your id into the box labeled "Enter Model Id".
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part3step3.png?raw=true" height="350">  
+
+***
+4. Click the "Generate FFlags" button.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part3step4.png?raw=true" height="350">  
+
+***
+5. Once the program finishes, your done! You can close it and Roblox Studio. If you found it helpful you can star the repository or [follow me](https://axell.me/follow) on github.
+<img src="https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/images/part3step5.png?raw=true" height="350">  
+
+## Issues
+If your running into errors make sure that: 
+* Roblox is closed and you only have one instance of the Roblox Texture Pack Generator open.
+* You havent messed with your "ClientAppSettings.json" File and theres no syntax error in your "ClientAppSettings.json" file. [Clear your fflags and fix this issue here.](https://github.com/Axelanse/RobloxTexturePackGenerator/blob/main/basefiles/FixFFlags.exe)
+
+If you still get an error, open an issue [here](https://github.com/Axelanse/RobloxTexturePackGenerator/issues).
